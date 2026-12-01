@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="310" viewBox="0 0 840 310" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="840" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070e1c"/>
+      <stop offset="55%" stop-color="#0c172b"/>
+      <stop offset="100%" stop-color="#071120"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="paypalBg" x1="0" y1="0" x2="254" y2="164" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#11244a"/>
+      <stop offset="100%" stop-color="#091328"/>
+    </linearGradient>
+    <linearGradient id="bankBg" x1="0" y1="0" x2="254" y2="164" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0e1029"/>
+    </linearGradient>
+    <linearGradient id="usdtBg" x1="0" y1="0" x2="254" y2="164" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b2d32"/>
+      <stop offset="100%" stop-color="#07171c"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Main Frame -->
+  <rect width="840" height="310" rx="20" fill="url(#bgGrad)"/>
+  <rect width="840" height="310" rx="20" fill="url(#grid)"/>
+  <rect x="0.75" y="0.75" width="838.5" height="308.5" rx="19.25" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1.5"/>
+
+  <!-- Top Header -->
+  <rect x="28" y="24" width="212" height="24" rx="12" fill="#38bdf8" fill-opacity="0.1" stroke="#38bdf8" stroke-opacity="0.3"/>
+  <circle cx="42" cy="36" r="3.5" fill="#34d399"/>
+  <text x="53" y="40" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.4">THELOI // SUPPORT &amp; DONATE</text>
+
+  <text x="28" y="80" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="800">Support <tspan fill="url(#titleGrad)">TheLoi.</tspan></text>
+  <text x="28" y="102" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5">Help sustain open-source projects, automation tools, and technical sharing.</text>
+
+  <!-- CTA Pill -->
+  <rect x="652" y="34" width="160" height="34" rx="17" fill="#0284c7" fill-opacity="0.22" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <circle cx="670" cy="51" r="3.5" fill="#34d399"/>
+  <text x="682" y="55" fill="#e0f2fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">theloi.io.vn/pay ↗</text>
+
+  <!-- Card 1: PayPal (Cobalt Blue) -->
+  <g transform="translate(28, 124)">
+    <rect width="250" height="158" rx="14" fill="url(#paypalBg)" stroke="#3b82f6" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="16" y="16" width="32" height="32" rx="9" fill="#1d4ed8"/>
+    <text x="26" y="38" fill="#ffffff" font-family="Georgia, serif" font-style="italic" font-size="18" font-weight="900">P</text>
+    <text x="58" y="28" fill="#93c5fd" font-family="ui-monospace, monospace" font-size="9" font-weight="700" letter-spacing="1">INTERNATIONAL</text>
+    <text x="58" y="45" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15" font-weight="700">PayPal</text>
+    <rect x="14" y="66" width="222" height="52" rx="9" fill="#040b18" fill-opacity="0.6" stroke="#3b82f6" stroke-opacity="0.22"/>
+    <text x="24" y="84" fill="#64748b" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700" letter-spacing="1">PAYPAL EMAIL</text>
+    <text x="24" y="104" fill="#e2e8f0" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">theloi194@gmail.com</text>
+    <text x="16" y="140" fill="#93c5fd" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11">Global instant support</text>
+  </g>
+
+  <!-- Card 2: VietinBank (Indigo/Violet) -->
+  <g transform="translate(295, 124)">
+    <rect width="250" height="158" rx="14" fill="url(#bankBg)" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="16" y="16" width="32" height="32" rx="9" fill="#4f46e5"/>
+    <text x="24" y="37" fill="#e0e7ff" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="800">VB</text>
+    <text x="58" y="28" fill="#c4b5fd" font-family="ui-monospace, monospace" font-size="9" font-weight="700" letter-spacing="1">VIETNAM BANK</text>
+    <text x="58" y="45" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15" font-weight="700">VietinBank</text>
+    <rect x="14" y="66" width="222" height="52" rx="9" fill="#070818" fill-opacity="0.6" stroke="#8b5cf6" stroke-opacity="0.22"/>
+    <text x="24" y="84" fill="#64748b" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700" letter-spacing="1">ACCOUNT NUMBER</text>
+    <text x="24" y="104" fill="#e2e8f0" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="700">0963159294</text>
+    <text x="16" y="140" fill="#c4b5fd" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11">Holder: Nguyễn Thế Lợi</text>
+  </g>
+
+  <!-- Card 3: USDT BEP20 (Teal/Emerald) -->
+  <g transform="translate(562, 124)">
+    <rect width="250" height="158" rx="14" fill="url(#usdtBg)" stroke="#14b8a6" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="16" y="16" width="32" height="32" rx="9" fill="#0d9488"/>
+    <text x="25" y="38" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="900">₮</text>
+    <text x="58" y="28" fill="#5eead4" font-family="ui-monospace, monospace" font-size="9" font-weight="700" letter-spacing="1">BNB SMART CHAIN</text>
+    <text x="58" y="45" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15" font-weight="700">USDT · BEP20</text>
+    <rect x="14" y="66" width="222" height="52" rx="9" fill="#031014" fill-opacity="0.6" stroke="#14b8a6" stroke-opacity="0.22"/>
+    <text x="24" y="84" fill="#64748b" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700" letter-spacing="1">WALLET ADDRESS (BEP20)</text>
+    <text x="24" y="104" fill="#e2e8f0" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">0x51b43240...8b39b158</text>
+    <text x="16" y="140" fill="#fbbf24" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5">Send via BEP20 network only</text>
+  </g>
+</svg>
