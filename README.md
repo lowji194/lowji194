@@ -64,17 +64,17 @@
 ## 📊 Live GitHub Dashboard
 
 <p align="center">
-  <img src="https://theloi.io.vn/dev/github-profile.php?type=stats" alt="Live GitHub profile statistics" width="100%">
+  <img src="https://theloi.io.vn/api/github/profile.svg?type=stats&amp;lang=en&amp;v=2" alt="Live GitHub profile statistics" width="100%">
 </p>
 
 <p align="center">
   <a href="https://github.com/lowji194?tab=repositories">
-    <img src="https://theloi.io.vn/dev/github-profile.php?type=repositories&amp;sort=stars" alt="Top starred GitHub repositories" width="100%">
+    <img src="https://theloi.io.vn/api/github/profile.svg?type=repositories&amp;sort=stars&amp;lang=en&amp;v=2" alt="Top starred GitHub repositories" width="100%">
   </a>
 </p>
 
 <p align="center">
-  <img src="https://theloi.io.vn/dev/github-profile.php?type=languages" alt="Programming language distribution" width="100%">
+  <img src="https://theloi.io.vn/api/github/profile.svg?type=languages&amp;lang=en&amp;v=2" alt="Programming language distribution" width="100%">
 </p>
 
 <p align="center">
