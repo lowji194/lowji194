@@ -64,17 +64,17 @@
 ## 📊 Thống kê GitHub trực tiếp
 
 <p align="center">
-  <img src="https://theloi.io.vn/dev/github-profile.php?type=stats" alt="Thống kê GitHub" width="100%">
+  <img src="https://theloi.io.vn/api/github/profile.svg?type=stats&amp;lang=vi&amp;v=2" alt="Thống kê GitHub" width="100%">
 </p>
 
 <p align="center">
   <a href="https://github.com/lowji194?tab=repositories">
-    <img src="https://theloi.io.vn/dev/github-profile.php?type=repositories&amp;sort=stars" alt="Các repository nổi bật theo số sao" width="100%">
+    <img src="https://theloi.io.vn/api/github/profile.svg?type=repositories&amp;sort=stars&amp;lang=vi&amp;v=2" alt="Các repository nổi bật theo số sao" width="100%">
   </a>
 </p>
 
 <p align="center">
-  <img src="https://theloi.io.vn/dev/github-profile.php?type=languages" alt="Phân bố ngôn ngữ lập trình" width="100%">
+  <img src="https://theloi.io.vn/api/github/profile.svg?type=languages&amp;lang=vi&amp;v=2" alt="Phân bố ngôn ngữ lập trình" width="100%">
 </p>
 
 <p align="center">
